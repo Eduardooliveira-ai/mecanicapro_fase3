@@ -1,0 +1,20 @@
+{
+  "name": "MecanicaPro",
+  "short_name": "MecanicaPro",
+  "description": "Sistema de gestão para oficinas mecânicas com 4 Agentes de IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["business", "productivity"],
+  "shortcuts": [
+    { "name": "Nova OS",    "url": "/os/nova",  "description": "Abrir nova ordem de serviço" },
+    { "name": "Clientes",  "url": "/clientes", "description": "Ver clientes" },
+    { "name": "Financeiro","url": "/financeiro","description": "Ver financeiro" }
+  ]
+}

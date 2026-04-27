@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #f59e0b;
+  --brand-dark: #d97706;
+}
+
+body {
+  background: #0f1117;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0f1117; }
+::-webkit-scrollbar-thumb { background: #1e2740; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2d3a5a; }
+
+/* Badge de status OS */
+.badge-orcamento   { @apply bg-slate-700 text-slate-200; }
+.badge-aprovada    { @apply bg-blue-900 text-blue-200; }
+.badge-em_andamento { @apply bg-amber-900 text-amber-200; }
+.badge-concluida   { @apply bg-green-900 text-green-200; }
+.badge-faturada    { @apply bg-purple-900 text-purple-200; }
+.badge-cancelada   { @apply bg-red-900 text-red-200; }
+
+/* Input padrão dark */
+.input-dark {
+  @apply bg-surface-card border border-surface-border rounded-lg px-3 py-2
+    text-sm text-slate-200 placeholder-slate-500
+    focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent
+    transition-all;
+}
+
+/* Botão primário */
+.btn-primary {
+  @apply bg-brand hover:bg-brand-dark text-black font-semibold
+    px-4 py-2 rounded-lg text-sm transition-colors;
+}
+
+/* Botão secundário */
+.btn-secondary {
+  @apply bg-surface-card hover:bg-surface-hover border border-surface-border
+    text-slate-300 px-4 py-2 rounded-lg text-sm transition-colors;
+}
+
+/* Card padrão */
+.card {
+  @apply bg-surface-card border border-surface-border rounded-xl p-4;
+}
+
+/* ── Impressão da OS ─────────────────────────────────────── */
+@media print {
+  body { background: #fff !important; color: #000 !important; font-size: 12px; }
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  .print-page { width: 210mm; min-height: 297mm; padding: 15mm; margin: 0 auto; }
+  .print-border { border: 1px solid #ccc !important; }
+  .print-text-black { color: #000 !important; }
+  a { text-decoration: none; color: #000; }
+}
+.print-only { display: none; }
